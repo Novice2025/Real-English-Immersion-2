@@ -1,0 +1,1437 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Real English Immersion</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #141414;
+            color: #e5e7eb;
+        }
+        .container-bg {
+            background-color: #1f1f1f;
+            border-radius: 1.5rem;
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.3), 0 4px 6px -2px rgba(0, 0, 0, 0.2);
+            max-width: 900px;
+            margin: 2rem auto;
+            padding: 2rem;
+        }
+        .gradient-text {
+            background-image: linear-gradient(to right, #6b46c1, #805ad5, #a366ff);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            font-size: 2.5rem;
+            font-weight: 700;
+            line-height: 1;
+            display: inline-block;
+        }
+        .section-title {
+            color: #d1d5db;
+            font-weight: 600;
+            font-size: 1.5rem;
+            border-bottom: 2px solid #4b5563;
+            padding-bottom: 0.5rem;
+            margin-bottom: 1rem;
+        }
+    </style>
+</head>
+<body class="bg-gray-900 flex items-center justify-center min-h-screen">
+    <div class="container-bg">
+        <div class="flex flex-wrap justify-center sm:justify-between items-center mb-6">
+            <div class="flex flex-wrap justify-center gap-2 mb-2 sm:mb-0">
+                <button id="lesson1Btn" class="p-2 px-4 rounded-lg bg-gray-700 text-gray-200 font-semibold hover:bg-gray-600 transition-colors">
+                    Lição 1
+                </button>
+                <button id="lesson2Btn" class="p-2 px-4 rounded-lg bg-gray-700 text-gray-200 font-semibold hover:bg-gray-600 transition-colors">
+                    Lição 2
+                </button>
+                <button id="lesson3Btn" class="p-2 px-4 rounded-lg bg-gray-700 text-gray-200 font-semibold hover:bg-gray-600 transition-colors">
+                    Lição 3
+                </button>
+                <button id="lesson4Btn" class="p-2 px-4 rounded-lg bg-gray-700 text-gray-200 font-semibold hover:bg-gray-600 transition-colors">
+                    Lição 4
+                </button>
+                <button id="lesson5Btn" class="p-2 px-4 rounded-lg bg-gray-700 text-gray-200 font-semibold hover:bg-gray-600 transition-colors">
+                    Lição 5
+                </button>
+                <button id="lesson6Btn" class="p-2 px-4 rounded-lg bg-gray-700 text-gray-200 font-semibold hover:bg-gray-600 transition-colors">
+                    Lição 6
+                </button>
+                <button id="lesson7Btn" class="p-2 px-4 rounded-lg bg-gray-700 text-gray-200 font-semibold hover:bg-gray-600 transition-colors">
+                    Lição 7
+                </button>
+                <button id="lesson8Btn" class="p-2 px-4 rounded-lg bg-gray-700 text-gray-200 font-semibold hover:bg-gray-600 transition-colors">
+                    Lição 8
+                </button>
+                <button id="lesson9Btn" class="p-2 px-4 rounded-lg bg-gray-700 text-gray-200 font-semibold hover:bg-gray-600 transition-colors">
+                    Lição 9
+                </button>
+                <button id="lesson10Btn" class="p-2 px-4 rounded-lg bg-gray-700 text-gray-200 font-semibold hover:bg-gray-600 transition-colors">
+                    Lição 10
+                </button>
+                <button id="lesson11Btn" class="p-2 px-4 rounded-lg bg-gray-700 text-gray-200 font-semibold hover:bg-gray-600 transition-colors">
+                    Lição 11
+                </button>
+            </div>
+            <button id="langToggleBtn" class="p-2 px-4 rounded-lg bg-gray-700 text-gray-200 font-semibold hover:bg-gray-600 transition-colors">
+                Switch to English
+            </button>
+        </div>
+        
+        <h1 id="mainTitle" class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-center mb-6 text-gray-100">
+            Real English for Brazilians
+        </h1>
+        <div class="text-center mt-20">
+            <p class="text-3xl italic font-semibold text-gray-400">
+                O conteúdo da lição será carregado aqui.
+            </p>
+            <p class="text-lg text-gray-500 mt-4">
+                Por favor, adicione os dados das lições no código JavaScript.
+            </p>
+        </div>
+        
+        <div class="p-6">
+            <!-- 🟥 01 — Cena Imersiva -->
+            <div class="bg-gray-800 p-6 rounded-xl mb-8 border border-gray-700">
+                <h2 id="sectionTitle1" class="section-title text-gray-300">Cena Imersiva</h2>
+                <div class="flex items-center mb-4">
+                    <span class="text-2xl mr-4">🎬</span>
+                    <p id="scriptText" class="text-lg text-gray-200 leading-relaxed font-bold"></p>
+                </div>
+                <p id="situationText" class="text-xl italic font-semibold text-gray-400 mb-6"></p>
+                <div class="mt-4 pt-4 border-t border-gray-700">
+                    <p id="ptContextText" class="text-base italic text-gray-500"></p>
+                </div>
+            </div>
+
+            <!-- 🟨 02 — Destaque da Expressão -->
+            <div class="text-center my-10">
+                <span id="phraseHighlight" class="gradient-text text-5xl sm:text-6xl lg:text-7xl"></span>
+            </div>
+            <div class="mb-8">
+                <h2 id="sectionTitle2" class="section-title">📌 Explicação</h2>
+                <p id="meaningText" class="text-lg text-gray-200 leading-relaxed"></p>
+            </div>
+            <div class="mb-8">
+                <h2 id="sectionTitle3" class="section-title">🇧🇷 Equivalente natural no Brasil</h2>
+                <p id="equivalentText1" class="text-lg text-gray-200 leading-relaxed font-semibold"></p>
+            </div>
+            
+            <!-- 🟫 Nova seção de Sinônimos e Variações -->
+            <div class="mb-8">
+                <h2 id="sectionTitleSynonyms" class="section-title">✨ Sinônimos e Variações</h2>
+                <ul id="synonymsList" class="list-disc list-inside text-lg text-gray-200 leading-relaxed pl-4"></ul>
+            </div>
+
+            <!-- 🟦 03 — Diálogo Bilíngue -->
+            <div class="mb-8">
+                <h2 id="sectionTitle4" class="section-title">💬 Diálogo Bilíngue</h2>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div class="bg-gray-800 p-6 rounded-xl border border-gray-600">
+                        <h3 class="text-xl font-bold mb-4 text-indigo-400" id="englishTitle">English</h3>
+                        <div id="englishDialogue"></div>
+                    </div>
+                    <div class="bg-gray-800 p-6 rounded-xl border border-gray-600">
+                        <h3 class="text-xl font-bold mb-4 text-purple-400" id="portugueseTitle">Português</h3>
+                        <div id="portugueseDialogue"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 🟩 04 — Dicas e Associações -->
+            <div class="mb-8">
+                <h2 id="sectionTitle5" class="section-title">🎯 Dicas e Associações</h2>
+                <ul id="usageTips" class="list-disc list-inside text-lg text-gray-200 leading-relaxed pl-4"></ul>
+            </div>
+
+            <!-- 🟪 05 — Exercício de Fixação -->
+            <div class="p-6 bg-purple-900 rounded-xl border-2 border-purple-700">
+                <h2 id="exerciseTitle" class="section-title text-purple-400">🧩 Exercício de Fixação</h2>
+                <p id="exerciseScene" class="text-lg text-gray-200 leading-relaxed mb-4"></p>
+                <p id="exercisePrompt" class="text-lg text-gray-200 leading-relaxed mb-4"></p>
+                <div class="flex flex-col sm:flex-row items-center gap-4">
+                    <input id="exerciseInput" type="text" placeholder="Type the expression here..." class="flex-grow p-3 rounded-lg border-2 border-gray-600 bg-gray-800 text-gray-200 focus:outline-none focus:ring-2 focus:ring-purple-500">
+                    <button id="submitBtn" class="bg-purple-600 text-white font-bold py-3 px-6 rounded-lg shadow-lg hover:bg-purple-700 transition-colors">
+                        Check Answer
+                    </button>
+                </div>
+                <div id="feedback" class="mt-4 text-center font-semibold text-lg" style="display: none;"></div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const lessons = {
+                'lesson1': {
+                    pt: {
+                        mainTitle: "Real English for Brazilians",
+                        langToggleBtn: "Switch to English",
+                        sectionTitle1: "Cena Imersiva",
+                        scriptText: "ANA: \"Uau, seu cabelo ficou incrível! Deixa você mais jovem!\" JOÃO: \"Ah, não é pra tanto! Fico feliz que você gostou.\"",
+                        situationText: "Uma forma educada e modesta de responder a um elogio, especialmente quando se sente um pouco envergonhado ou não concorda totalmente.",
+                        ptContextText: "Contexto: Ana e João estão em uma cafeteria. Ana elogia a aparência de João, que tem um novo corte de cabelo.",
+                        phraseHighlight: "That's not so",
+                        sectionTitle2: "📌 Explicação",
+                        meaningText: "Essa expressão é uma forma educada e humilde de recusar um elogio, como se estivesse dizendo \"não é bem assim\" ou \"você está exagerando\".",
+                        sectionTitle3: "🇧🇷 Equivalente natural no Brasil",
+                        equivalentText1: "Não é pra tanto.",
+                        sectionTitleSynonyms: "✨ Sinônimos e Variações",
+                        synonyms: [{
+                            text: "Oh, não diga isso."
+                        }, {
+                            text: "Não é bem assim."
+                        }, {
+                            text: "Você é muito gentil."
+                        }],
+                        sectionTitle4: "💬 Diálogo Bilíngue",
+                        englishTitle: "English",
+                        portugueseTitle: "Português",
+                        dialogue: [{
+                            en: "Jessica: \"You're the best cook in this city!\"",
+                            pt: "Jessica: \"Você é o melhor cozinheiro da cidade!\""
+                        }, {
+                            en: "Mark: \"That's not so, but thanks for the compliment.\"",
+                            pt: "Mark: \"Não é pra tanto, mas obrigado pelo elogio.\""
+                        }, {
+                            en: "Sarah: \"Your presentation was amazing, you're a genius!\"",
+                            pt: "Sarah: \"Sua apresentação foi incrível, você é um gênio!\""
+                        }, {
+                            en: "Peter: \"That's not so. I just had a lot of help.\"",
+                            pt: "Peter: \"Não é pra tanto. Eu só tive bastante ajuda.\""
+                        }],
+                        sectionTitle5: "🎯 Dicas e Associações",
+                        usageTips: [{
+                            text: "Usada para mostrar modéstia, não para discordar de forma rude."
+                        }, {
+                            text: "É uma expressão bastante formal e educada."
+                        }, {
+                            text: "Pode ser substituída por um simples 'Thank you' para não soar tão antiquada em contextos informais."
+                        }, {
+                            text: "💡 Lembre-se: A pronúncia de \"so\" tem o som de \"ô\" alongado, como em \"sôu\"."
+                        }],
+                        sectionTitle6: "🧩 Exercício de Fixação",
+                        exerciseScene: "Cena: Você terminou de consertar um computador e seu amigo te elogia. ",
+                        exercisePrompt: "Como você responde de forma modesta e educada?",
+                        correctAnswer: "That's not so",
+                        inputPlaceholder: "Type the expression here...",
+                        submitBtn: "Check Answer",
+                        feedbackCorrect: "Perfeito! Você usou a expressão no contexto certo. Continue assim!",
+                        feedbackIncorrect: "Quase lá! Lembre-se que a expressão completa é 'That's not so'. Tente novamente!"
+                    },
+                    en: {
+                        mainTitle: "Real English for Brazilians",
+                        langToggleBtn: "Mudar para Português",
+                        sectionTitle1: "Immersive Scene",
+                        scriptText: "ANA: \"Wow, your new haircut looks amazing! It makes you look so much younger!\" JOÃO: \"Oh, that's not so. I'm glad you like it.\"",
+                        situationText: "A polite and modest way to respond to a compliment, especially when feeling a bit embarrassed or not fully agreeing.",
+                        ptContextText: "Context: Ana and João are in a cafe. Ana compliments João on his new haircut.",
+                        phraseHighlight: "That's not so",
+                        sectionTitle2: "📌 Explanation",
+                        meaningText: "This expression is a polite and humble way to decline a compliment, as if you're saying \"it's not quite like that\" or \"you're exaggerating\".",
+                        sectionTitle3: "🇧🇷 Natural equivalent in Brazil",
+                        equivalentText1: "It's not that much.",
+                        sectionTitleSynonyms: "✨ Synonyms and Variations",
+                        synonyms: [{
+                            text: "Oh, don't say that."
+                        }, {
+                            text: "It's not quite like that."
+                        }, {
+                            text: "You're too kind."
+                        }],
+                        sectionTitle4: "💬 Bilingual Dialogue",
+                        englishTitle: "English",
+                        portugueseTitle: "Portuguese",
+                        dialogue: [{
+                            en: "Jessica: \"You're the best cook in this city!\"",
+                            pt: "Jessica: \"Você é o melhor cozinheiro da cidade!\""
+                        }, {
+                            en: "Mark: \"That's not so, but thanks for the compliment.\"",
+                            pt: "Mark: \"Não é pra tanto, mas obrigado pelo elogio.\""
+                        }, {
+                            en: "Sarah: \"Your presentation was amazing, you're a genius!\"",
+                            pt: "Sarah: \"Sua apresentação foi incrível, você é um gênio!\""
+                        }, {
+                            en: "Peter: \"That's not so. I just had a lot of help.\"",
+                            pt: "Peter: \"Não é pra tanto. Eu só tive bastante ajuda.\""
+                        }],
+                        sectionTitle5: "🎯 Tips and Associations",
+                        usageTips: [{
+                            text: "Used to show modesty, not to disagree rudely."
+                        }, {
+                            text: "It is a very formal and polite expression."
+                        }, {
+                            text: "It can be replaced by a simple 'Thank you' to avoid sounding so old-fashioned in informal contexts."
+                        }, {
+                            text: "💡 Remember: The pronunciation of \"so\" has a long 'o' sound, like in \"sow\"."
+                        }],
+                        sectionTitle6: "🧩 Fixation Exercise",
+                        exerciseScene: "Scene: You just finished fixing a computer, and your friend compliments you.",
+                        exercisePrompt: "How do you respond modestly and politely?",
+                        correctAnswer: "That's not so",
+                        inputPlaceholder: "Digite a expressão aqui...",
+                        submitBtn: "Verificar Resposta",
+                        feedbackCorrect: "Perfect! You used the expression in the right context. Keep it up!",
+                        feedbackIncorrect: "Almost there! Remember the full expression is 'That's not so'. Try again!"
+                    }
+                },
+                'lesson2': {
+                    pt: {
+                        mainTitle: "Real English for Brazilians",
+                        langToggleBtn: "Switch to English",
+                        sectionTitle1: "Cena Imersiva",
+                        scriptText: "RAFAEL: \"Nós precisamos mudar a nossa estratégia de marketing.\" CARLA: \"Como assim? O que você quer dizer?\"",
+                        situationText: "Uma forma de pedir um esclarecimento sobre o motivo de uma afirmação, ou seja, para entender os detalhes por trás de uma ideia.",
+                        ptContextText: "Contexto: Rafael e Carla estão em uma reunião de trabalho discutindo o futuro de um projeto.",
+                        phraseHighlight: "How so?",
+                        sectionTitle2: "📌 Explicação",
+                        meaningText: "Essa é uma forma concisa de perguntar \"Como isso é assim?\" ou \"Por que isso?\". É usada para pedir que a pessoa explique melhor a razão ou a lógica por trás de sua fala. É uma forma educada de investigar sem parecer agressivo.",
+                        sectionTitle3: "🇧🇷 Equivalente natural no Brasil",
+                        equivalentText1: "Como assim?",
+                        sectionTitleSynonyms: "✨ Sinônimos e Variações",
+                        synonyms: [{
+                            text: "Pode me explicar?"
+                        }, {
+                            text: "Em que sentido?"
+                        }, {
+                            text: "Por que você diz isso?"
+                        }],
+                        sectionTitle4: "💬 Diálogo Bilíngue",
+                        englishTitle: "English",
+                        portugueseTitle: "Português",
+                        dialogue: [{
+                            en: "Julia: \"I'm a little worried about the company's future.\"",
+                            pt: "Júlia: \"Estou um pouco preocupada com o futuro da empresa.\""
+                        }, {
+                            en: "Robert: \"How so? We just had a great quarter.\"",
+                            pt: "Roberto: \"Como assim? Acabamos de ter um ótimo trimestre.\""
+                        }, {
+                            en: "Sarah: \"I don't think this project will work out.\"",
+                            pt: "Sarah: \"Eu não acho que este projeto vai dar certo.\""
+                        }, {
+                            en: "Peter: \"How so? It seemed to be going well.\"",
+                            pt: "Peter: \"Como assim? Parecia estar indo bem.\""
+                        }],
+                        sectionTitle5: "🎯 Dicas e Associações",
+                        usageTips: [{
+                            text: "Use para pedir detalhes, não para duvidar de forma rude."
+                        }, {
+                            text: "É uma pergunta direta e informal, muito comum em conversas."
+                        }, {
+                            text: "Pode ser usada quando você está surpreso ou confuso com uma afirmação."
+                        }, {
+                            text: "💡 Lembre-se: Use a entonação de pergunta para soar natural, elevando o tom no final da frase."
+                        }],
+                        sectionTitle6: "🧩 Exercício de Fixação",
+                        exerciseScene: "Cena: Seu amigo te diz que o novo filme da Marvel é o pior de todos.",
+                        exercisePrompt: "Você não assistiu o filme e quer entender o motivo da crítica. Como você pergunta?",
+                        correctAnswer: "How so?",
+                        inputPlaceholder: "Digite a expressão aqui...",
+                        submitBtn: "Verificar Resposta",
+                        feedbackCorrect: "Perfeito! \"How so?\" é a pergunta ideal para pedir mais detalhes sobre o porquê.",
+                        feedbackIncorrect: "Quase lá! Lembre-se que a expressão completa é \"How so?\". Tente novamente!"
+                    },
+                    en: {
+                        mainTitle: "Real English for Brazilians",
+                        langToggleBtn: "Mudar para Português",
+                        sectionTitle1: "Immersive Scene",
+                        scriptText: "RAFAEL: \"We need to change our marketing strategy.\" CARLA: \"How so? What do you mean?\"",
+                        situationText: "A way to ask for clarification on the reason for a statement, that is, to understand the details behind an idea.",
+                        ptContextText: "Context: Rafael and Carla are in a work meeting discussing the future of a project.",
+                        phraseHighlight: "How so?",
+                        sectionTitle2: "📌 Explanation",
+                        meaningText: "This is a concise way to ask \"How is that so?\" or \"Why is that?\". It's used to ask the person to better explain the reason or logic behind what they said. It's a polite way to inquire without sounding aggressive.",
+                        sectionTitle3: "🇧🇷 Natural equivalent in Brazil",
+                        equivalentText1: "Como assim?",
+                        sectionTitleSynonyms: "✨ Synonyms and Variations",
+                        synonyms: [{
+                            text: "Could you explain?"
+                        }, {
+                            text: "In what way?"
+                        }, {
+                            text: "Why do you say that?"
+                        }],
+                        sectionTitle4: "💬 Bilingual Dialogue",
+                        englishTitle: "English",
+                        portugueseTitle: "Portuguese",
+                        dialogue: [{
+                            en: "Julia: \"I'm a little worried about the company's future.\"",
+                            pt: "Júlia: \"Estou um pouco preocupada com o futuro da empresa.\""
+                        }, {
+                            en: "Robert: \"How so? We just had a great quarter.\"",
+                            pt: "Roberto: \"Como assim? Acabamos de ter um ótimo trimestre.\""
+                        }, {
+                            en: "Sarah: \"I don't think this project will work out.\"",
+                            pt: "Sarah: \"Eu não acho que este projeto vai dar certo.\""
+                        }, {
+                            en: "Peter: \"How so? It seemed to be going well.\"",
+                            pt: "Peter: \"Como assim? Parecia estar indo bem.\""
+                        }],
+                        sectionTitle5: "🎯 Tips and Associations",
+                        usageTips: [{
+                            text: "Use to ask for details, not to disagree rudely."
+                        }, {
+                            text: "It is a direct and informal question, very common in conversations."
+                        }, {
+                            text: "It can be used when you are surprised or confused by a statement."
+                        }, {
+                            text: "💡 Remember: Use a questioning intonation to sound natural, raising your tone at the end of the sentence."
+                        }],
+                        sectionTitle6: "🧩 Fixation Exercise",
+                        exerciseScene: "Scene: Your friend tells you the new Marvel movie is the worst of all time.",
+                        exercisePrompt: "You haven't seen the movie and you want to understand the reason for the criticism. How do you ask?",
+                        correctAnswer: "How so?",
+                        inputPlaceholder: "Digite a expressão aqui...",
+                        submitBtn: "Verificar Resposta",
+                        feedbackCorrect: "Perfect! \"How so?\" is the ideal question to ask for more details on why.",
+                        feedbackIncorrect: "Almost there! Remember the full expression is \"How so?\". Try again!"
+                    }
+                },
+                'lesson3': {
+                    pt: {
+                        mainTitle: "Real English for Brazilians",
+                        langToggleBtn: "Switch to English",
+                        sectionTitle1: "Cena Imersiva",
+                        scriptText: "JUIZ: \"Atenção, a corte está em sessão.\" JORNALISTA: \"A mídia está em polvorosa, este é um caso de grande repercussão!\"",
+                        situationText: "Usado para descrever um caso legal, um evento ou um projeto que atrai muita atenção pública e cobertura da mídia.",
+                        ptContextText: "Contexto: Um jornalista está cobrindo um julgamento importante e comenta sobre a repercussão do evento.",
+                        phraseHighlight: "It is a high profile case",
+                        sectionTitle2: "📌 Explicação",
+                        meaningText: "A expressão **high profile** se refere a algo ou alguém que é muito famoso ou importante, e que recebe muita atenção do público e da mídia. Usar a expressão é uma forma de enfatizar a importância e o impacto de um evento.",
+                        sectionTitle3: "🇧🇷 Equivalente natural no Brasil",
+                        equivalentText1: "É um caso de grande repercussão.",
+                        sectionTitleSynonyms: "✨ Sinônimos e Variações",
+                        synonyms: [{
+                            text: "It's a very prominent case."
+                        }, {
+                            text: "It's a high-visibility case."
+                        }, {
+                            text: "It's a well-known case."
+                        }],
+                        sectionTitle4: "💬 Diálogo Bilíngue",
+                        englishTitle: "English",
+                        portugueseTitle: "Português",
+                        dialogue: [{
+                            en: "Reporter: \"Why is everyone so interested in this political scandal?\"",
+                            pt: "Repórter: \"Por que todo mundo está tão interessado neste escândalo político?\""
+                        }, {
+                            en: "Editor: \"Because it's a high-profile case. It could affect the entire election.\"",
+                            pt: "Editor: \"Porque é um caso de grande repercussão. Isso pode afetar toda a eleição.\""
+                        }, {
+                            en: "Anna: \"Is that new movie getting a lot of attention?\"",
+                            pt: "Anna: \"Aquele novo filme está recebendo muita atenção?\""
+                        }, {
+                            en: "Ben: \"Yes, it is a high-profile case. It's a contender for the Oscar.\"",
+                            pt: "Ben: \"Sim, é um caso de grande repercussão. É um forte candidato ao Oscar.\""
+                        }],
+                        sectionTitle5: "🎯 Dicas e Associações",
+                        usageTips: [{
+                            text: "Pode ser usado para casos legais, projetos de trabalho, escândalos, ou até mesmo pessoas famosas."
+                        }, {
+                            text: "Transmite um tom formal e sério."
+                        }, {
+                            text: "Não é uma expressão para ser usada no dia a dia, para descrever coisas triviais."
+                        }, {
+                            text: "💡 Lembre-se: 'Profile' aqui significa 'perfil' ou 'visibilidade', e não 'perfil de rede social'."
+                        }],
+                        sectionTitle6: "🧩 Exercício de Fixação",
+                        exerciseScene: "Cena: Seu chefe te pergunta por que um novo projeto está recebendo tanta atenção da imprensa e das redes sociais.",
+                        exercisePrompt: "Como você explica que o projeto tem grande visibilidade e importância?",
+                        correctAnswer: "It is a high profile case",
+                        inputPlaceholder: "Type the expression here...",
+                        submitBtn: "Check Answer",
+                        feedbackCorrect: "Perfeito! A expressão se encaixa perfeitamente no contexto de um projeto que está nos holofotes.",
+                        feedbackIncorrect: "Quase lá! Lembre-se que a expressão é 'It is a high profile case'. Tente novamente!"
+                    },
+                    en: {
+                        mainTitle: "Real English for Brazilians",
+                        langToggleBtn: "Mudar para Português",
+                        sectionTitle1: "Immersive Scene",
+                        scriptText: "JUDGE: \"Attention, the court is in session.\" JOURNALIST: \"The media is in an uproar, this is a high profile case!\"",
+                        situationText: "Used to describe a legal case, event, or project that attracts a lot of public attention and media coverage.",
+                        ptContextText: "Context: A journalist is covering an important trial and comments on the event's repercussion.",
+                        phraseHighlight: "It is a high profile case",
+                        sectionTitle2: "📌 Explanation",
+                        meaningText: "The expression **high profile** refers to something or someone who is very famous or important, and who receives a lot of attention from the public and the media. Using the expression is a way to emphasize the importance and impact of an event.",
+                        sectionTitle3: "🇧🇷 Natural equivalent in Brazil",
+                        equivalentText1: "It's a case of great repercussion.",
+                        sectionTitleSynonyms: "✨ Synonyms and Variations",
+                        synonyms: [{
+                            text: "It's a very prominent case."
+                        }, {
+                            text: "It's a high-visibility case."
+                        }, {
+                            text: "It's a well-known case."
+                        }],
+                        sectionTitle4: "💬 Bilingual Dialogue",
+                        englishTitle: "English",
+                        portugueseTitle: "Portuguese",
+                        dialogue: [{
+                            en: "Reporter: \"Why is everyone so interested in this political scandal?\"",
+                            pt: "Repórter: \"Por que todo mundo está tão interessado neste escândalo político?\""
+                        }, {
+                            en: "Editor: \"Because it's a high-profile case. It could affect the entire election.\"",
+                            pt: "Editor: \"Porque é um caso de grande repercussão. Isso pode afetar toda a eleição.\""
+                        }, {
+                            en: "Anna: \"Is that new movie getting a lot of attention?\"",
+                            pt: "Anna: \"Aquele novo filme está recebendo muita atenção?\""
+                        }, {
+                            en: "Ben: \"Yes, it is a high-profile case. It's a contender for the Oscar.\"",
+                            pt: "Ben: \"Sim, é um caso de grande repercussão. É um forte candidato ao Oscar.\""
+                        }],
+                        sectionTitle5: "🎯 Dicas e Associações",
+                        usageTips: [{
+                            text: "Can be used for legal cases, work projects, scandals, or even famous people."
+                        }, {
+                            text: "Conveys a formal and serious tone."
+                        }, {
+                            text: "It's not an expression to be used in daily life to describe trivial things."
+                        }, {
+                            text: "💡 Remember: 'Profile' here means 'visibility' or 'prominence,' not a social media profile."
+                        }],
+                        sectionTitle6: "🧩 Fixation Exercise",
+                        exerciseScene: "Scene: Your boss asks you why a new project is receiving so much attention from the press and social media.",
+                        exercisePrompt: "How do you explain that the project has great visibility and importance?",
+                        correctAnswer: "It is a high profile case",
+                        inputPlaceholder: "Digite a expressão aqui...",
+                        submitBtn: "Verificar Resposta",
+                        feedbackCorrect: "Perfect! The expression fits perfectly into the context of a project that is in the spotlight.",
+                        feedbackIncorrect: "Almost there! Remember the expression is 'It is a high profile case'. Try again!"
+                    }
+                },
+                'lesson4': {
+                    pt: {
+                        mainTitle: "Real English for Brazilians",
+                        langToggleBtn: "Switch to English",
+                        sectionTitle1: "Cena Imersiva",
+                        scriptText: "JOSÉ: \"Onde foi parar o dinheiro do aluguel? A conta está vazia!\" CARLOS: \"Não sei, achei que estaria lá.\" JOSÉ: \"Vazia?! Você esvaziou a conta!\"",
+                        situationText: "Usada para acusar alguém de ter esvaziado, ou seja, de ter retirado todo o dinheiro de uma conta bancária ou financeira.",
+                        ptContextText: "Contexto: José e Carlos, que moram juntos, olham o extrato da conta conjunta e descobrem que todo o dinheiro sumiu.",
+                        phraseHighlight: "You drained the account",
+                        sectionTitle2: "📌 Explicação",
+                        meaningText: "A palavra **drained** (esvaziado/seco) é geralmente usada para líquidos, como em 'drenar a água'. No contexto financeiro, ela é usada para dizer que todo o dinheiro foi retirado, deixando a conta completamente vazia, como se a conta fosse um recipiente que foi esvaziado.",
+                        sectionTitle3: "🇧🇷 Equivalente natural no Brasil",
+                        equivalentText1: "Você esvaziou a conta.",
+                        sectionTitleSynonyms: "✨ Sinônimos e Variações",
+                        synonyms: [{
+                            text: "You emptied the account."
+                        }, {
+                            text: "You wiped out the funds."
+                        }, {
+                            text: "The account is completely empty."
+                        }],
+                        sectionTitle4: "💬 Diálogo Bilíngue",
+                        englishTitle: "English",
+                        portugueseTitle: "Português",
+                        dialogue: [{
+                            en: "Manager: \"The budget for the new project is gone.\"",
+                            pt: "Gerente: \"O orçamento para o novo projeto acabou.\""
+                        }, {
+                            en: "Accountant: \"What do you mean? You drained the account!\"",
+                            pt: "Contador: \"Como assim? Você esvaziou a conta!\""
+                        }, {
+                            en: "Sarah: \"I wanted to buy a new laptop, but I can't find my money anywhere.\"",
+                            pt: "Sarah: \"Eu queria comprar um laptop novo, mas não consigo encontrar meu dinheiro em lugar nenhum.\""
+                        }, {
+                            en: "Mom: \"That's because you spent it all. You drained the account.\"",
+                            pt: "Mãe: \"Isso é porque você gastou tudo. Você esvaziou a conta.\""
+                        }],
+                        sectionTitle5: "🎯 Dicas e Associações",
+                        usageTips: [{
+                            text: "Geralmente usada em situações de surpresa e frustração, quando o dinheiro de uma conta deveria estar lá, mas sumiu."
+                        }, {
+                            text: "A expressão é forte e indica que a retirada foi completa."
+                        }, {
+                            text: "Não é uma frase para usar em brincadeiras leves, pois tem um tom de acusação."
+                        }, {
+                            text: "💡 Lembre-se: 'Drain' pode ter outros significados, como 'esgotar' a energia de alguém, como em 'This work is draining me' (Este trabalho está me esgotando)."
+                        }],
+                        sectionTitle6: "🧩 Exercício de Fixação",
+                        exerciseScene: "Cena: Você descobre que seu irmão mais novo gastou todo o dinheiro que estava na conta de vocês.",
+                        exercisePrompt: "Como você confronta seu irmão e expressa sua frustração com a falta de dinheiro?",
+                        correctAnswer: "You drained the account",
+                        inputPlaceholder: "Type the expression here...",
+                        submitBtn: "Check Answer",
+                        feedbackCorrect: "Perfeito! Você usou a expressão no contexto certo. Continue assim!",
+                        feedbackIncorrect: "Quase lá! Lembre-se que a expressão completa é 'You drained the account'. Tente novamente!"
+                    },
+                    en: {
+                        mainTitle: "Real English for Brazilians",
+                        langToggleBtn: "Mudar para Português",
+                        sectionTitle1: "Immersive Scene",
+                        scriptText: "JOSÉ: \"Where did the rent money go? The account is empty!\" CARLOS: \"I don't know, I thought it would be there.\" JOSÉ: \"Empty?! You drained the account!\"",
+                        situationText: "Used to accuse someone of having emptied, that is, of having withdrawn all the money from a bank or financial account.",
+                        ptContextText: "Context: José and Carlos, who live together, look at the joint account statement and discover that all the money is gone.",
+                        phraseHighlight: "You drained the account",
+                        sectionTitle2: "📌 Explanation",
+                        meaningText: "The word **drained** is generally used for liquids, as in 'draining the water.' In a financial context, it is used to say that all the money has been withdrawn, leaving the account completely empty, as if the account were a container that was emptied.",
+                        sectionTitle3: "🇧🇷 Natural equivalent in Brazil",
+                        equivalentText1: "Você esvaziou a conta.",
+                        sectionTitleSynonyms: "✨ Synonyms and Variations",
+                        synonyms: [{
+                            text: "You emptied the account."
+                        }, {
+                            text: "You wiped out the funds."
+                        }, {
+                            text: "The account is completely empty."
+                        }],
+                        sectionTitle4: "💬 Bilingual Dialogue",
+                        englishTitle: "English",
+                        portugueseTitle: "Portuguese",
+                        dialogue: [{
+                            en: "Manager: \"The budget for the new project is gone.\"",
+                            pt: "Gerente: \"O orçamento para o novo projeto acabou.\""
+                        }, {
+                            en: "Accountant: \"What do you mean? You drained the account!\"",
+                            pt: "Contador: \"Como assim? Você esvaziou a conta!\""
+                        }, {
+                            en: "Sarah: \"I wanted to buy a new laptop, but I can't find my money anywhere.\"",
+                            pt: "Sarah: \"Eu queria comprar um laptop novo, mas não consigo encontrar meu dinheiro em lugar nenhum.\""
+                        }, {
+                            en: "Mom: \"That's because you spent it all. You drained the account.\"",
+                            pt: "Mãe: \"Isso é porque você gastou tudo. Você esvaziou a conta.\""
+                        }],
+                        sectionTitle5: "🎯 Dicas e Associações",
+                        usageTips: [{
+                            text: "Generally used in situations of surprise and frustration, when money that should be in an account is missing."
+                        }, {
+                            text: "The expression is strong and indicates that the withdrawal was complete."
+                        }, {
+                            text: "It's not a phrase to be used lightly, as it has a tone of accusation."
+                        }, {
+                            text: "💡 Remember: 'Drain' can have other meanings, such as 'draining' someone's energy, as in 'This work is draining me'."
+                        }],
+                        sectionTitle6: "🧩 Fixation Exercise",
+                        exerciseScene: "Scene: You discover that your younger brother spent all the money that was in your joint account.",
+                        exercisePrompt: "How do you confront your brother and express your frustration with the lack of money?",
+                        correctAnswer: "You drained the account",
+                        inputPlaceholder: "Digite a expressão aqui...",
+                        submitBtn: "Verificar Resposta",
+                        feedbackCorrect: "Perfect! You used the expression in the right context. Keep it up!",
+                        feedbackIncorrect: "Almost there! Remember the full expression is 'You drained the account'. Try again!"
+                    }
+                },
+                'lesson5': {
+                    pt: {
+                        mainTitle: "Real English for Brazilians",
+                        langToggleBtn: "Switch to English",
+                        sectionTitle1: "Cena Imersiva",
+                        scriptText: "TÉCNICO: \"A máquina não está ligando, mas a luz do painel pisca.\" ENGENHEIRO: \"Essa dica me ajuda a identificar o problema na hora!\"",
+                        situationText: "Usado para expressar que uma informação específica ou uma pista ajuda a encontrar a causa de um problema de forma rápida e precisa.",
+                        ptContextText: "Contexto: Um engenheiro e um técnico estão tentando consertar um equipamento complexo que parou de funcionar.",
+                        phraseHighlight: "That helps me pinpoint the problem immediately",
+                        sectionTitle2: "📌 Explicação",
+                        meaningText: "A palavra **pinpoint** significa localizar algo com precisão. **Immediately** reforça a ideia de que a solução é imediata. A frase é muito comum em contextos de resolução de problemas, como tecnologia, medicina e investigação.",
+                        sectionTitle3: "🇧🇷 Equivalente natural no Brasil",
+                        equivalentText1: "Isso me ajuda a identificar o problema na hora.",
+                        sectionTitleSynonyms: "✨ Sinônimos e Variações",
+                        synonyms: [{
+                            text: "That immediately tells me what's wrong."
+                        }, {
+                            text: "That information is key to solving this."
+                        }, {
+                            text: "I can now zero in on the issue."
+                        }],
+                        sectionTitle4: "💬 Diálogo Bilíngue",
+                        englishTitle: "English",
+                        portugueseTitle: "Português",
+                        dialogue: [{
+                            en: "Doctor: \"The patient's lab results show a high level of a rare enzyme.\"",
+                            pt: "Doutor: \"Os exames do paciente mostram um nível elevado de uma enzima rara.\""
+                        }, {
+                            en: "Specialist: \"That helps me pinpoint the problem immediately. It's a neurological condition.\"",
+                            pt: "Especialista: \"Isso me ajuda a identificar o problema na hora. É uma condição neurológica.\""
+                        }, {
+                            en: "Detective: \"The thief only stole the watch, nothing else.\"",
+                            pt: "Detetive: \"O ladrão só roubou o relógio, nada mais.\""
+                        }, {
+                            en: "Investigator: \"That helps me pinpoint the problem immediately. It's not a common robbery, it's something personal.\"",
+                            pt: "Investigador: \"Isso me ajuda a identificar o problema na hora. Não é um roubo comum, é algo pessoal.\""
+                        }],
+                        sectionTitle5: "🎯 Dicas e Associações",
+                        usageTips: [{
+                            text: "A expressão é profissional e indica que você é capaz de resolver o problema rapidamente."
+                        }, {
+                            text: "É muito usada para mostrar confiança na sua expertise."
+                        }, {
+                            text: "Use-a quando tiver uma 'sacada' que te leva direto à solução."
+                        }, {
+                            text: "💡 Lembre-se: 'Pinpoint' é um verbo que significa 'localizar com precisão', como se você estivesse usando a ponta de um alfinete para marcar um ponto exato em um mapa."
+                        }],
+                        sectionTitle6: "🧩 Exercício de Fixação",
+                        exerciseScene: "Cena: Seu colega de equipe diz que o site está lento apenas em um navegador.",
+                        exercisePrompt: "Como você responde para mostrar que a informação foi crucial?",
+                        correctAnswer: "That helps me pinpoint the problem immediately",
+                        inputPlaceholder: "Type the expression here...",
+                        submitBtn: "Check Answer",
+                        feedbackCorrect: "Perfeito! Você usou a expressão no contexto certo. Continue assim!",
+                        feedbackIncorrect: "Quase lá! Lembre-se que a expressão completa é 'That helps me pinpoint the problem immediately'. Tente novamente!"
+                    },
+                    en: {
+                        mainTitle: "Real English for Brazilians",
+                        langToggleBtn: "Mudar para Português",
+                        sectionTitle1: "Immersive Scene",
+                        scriptText: "TECHNICIAN: \"The machine isn't turning on, but the panel light is blinking.\" ENGINEER: \"That helps me pinpoint the problem immediately!\"",
+                        situationText: "Used to express that a specific piece of information or a clue helps to find the root cause of a problem quickly and precisely.",
+                        ptContextText: "Context: An engineer and a technician are trying to fix a complex piece of equipment that has stopped working.",
+                        phraseHighlight: "That helps me pinpoint the problem immediately",
+                        sectionTitle2: "📌 Explanation",
+                        meaningText: "The word **pinpoint** means to locate something with precision. **Immediately** reinforces the idea that the solution is immediate. The phrase is very common in problem-solving contexts, such as technology, medicine, and investigation.",
+                        sectionTitle3: "🇧🇷 Natural equivalent in Brazil",
+                        equivalentText1: "Isso me ajuda a identificar o problema na hora.",
+                        sectionTitleSynonyms: "✨ Synonyms and Variations",
+                        synonyms: [{
+                            text: "That immediately tells me what's wrong."
+                        }, {
+                            text: "That information is key to solving this."
+                        }, {
+                            text: "I can now zero in on the issue."
+                        }],
+                        sectionTitle4: "💬 Bilingual Dialogue",
+                        englishTitle: "English",
+                        portugueseTitle: "Portuguese",
+                        dialogue: [{
+                            en: "Doctor: \"The patient's lab results show a high level of a rare enzyme.\"",
+                            pt: "Doutor: \"Os exames do paciente mostram um nível elevado de uma enzima rara.\""
+                        }, {
+                            en: "Specialist: \"That helps me pinpoint the problem immediately. It's a neurological condition.\"",
+                            pt: "Especialista: \"Isso me ajuda a identificar o problema na hora. É uma condição neurológica.\""
+                        }, {
+                            en: "Detective: \"The thief only stole the watch, nothing else.\"",
+                            pt: "Detetive: \"O ladrão só roubou o relógio, nada mais.\""
+                        }, {
+                            en: "Investigator: \"That helps me pinpoint the problem immediately. It's not a common robbery, it's something personal.\"",
+                            pt: "Investigador: \"Isso me ajuda a identificar o problema na hora. Não é um roubo comum, é algo pessoal.\""
+                        }],
+                        sectionTitle5: "🎯 Dicas e Associações",
+                        usageTips: [{
+                            text: "The expression is professional and indicates that you are able to solve the problem quickly."
+                        }, {
+                            text: "It is widely used to show confidence in your expertise."
+                        }, {
+                            text: "Use it when you have an insight that leads you directly to the solution."
+                        }, {
+                            text: "💡 Remember: 'Pinpoint' is a verb that means 'to locate with precision,' as if you were using the tip of a pin to mark an exact spot on a map."
+                        }],
+                        sectionTitle6: "🧩 Fixation Exercise",
+                        exerciseScene: "Scene: Your teammate says the website is slow only on one browser.",
+                        exercisePrompt: "How do you respond to show that the information was crucial?",
+                        correctAnswer: "That helps me pinpoint the problem immediately",
+                        inputPlaceholder: "Digite a expressão aqui...",
+                        submitBtn: "Verificar Resposta",
+                        feedbackCorrect: "Perfect! You used the expression in the right context. Keep it up!",
+                        feedbackIncorrect: "Almost there! Remember the full expression is 'That helps me pinpoint the problem immediately'. Try again!"
+                    }
+                },
+                'lesson6': {
+                    pt: {
+                        mainTitle: "Real English for Brazilians",
+                        langToggleBtn: "Switch to English",
+                        sectionTitle1: "Cena Imersiva",
+                        scriptText: "CARLOS: \"Preciso ir agora, tenho uma reunião.\" ANA: \"Espera! Que bom que te encontrei! Preciso falar com você sobre o jantar de hoje.\"",
+                        situationText: "Usado para expressar alívio por ter encontrado alguém ou conseguido falar com a pessoa antes que ela partisse, fosse embora ou ficasse indisponível.",
+                        ptContextText: "Contexto: Ana está na porta do escritório, tentando falar com Carlos antes que ele saia para a reunião.",
+                        phraseHighlight: "I am glad to catch you",
+                        sectionTitle2: "📌 Explicação",
+                        meaningText: "A expressão **catch** aqui significa 'encontrar' ou 'pegar' alguém em um momento oportuno, geralmente antes que essa pessoa saia. A frase é usada para expressar gratidão ou alívio por ter tido a oportunidade de falar com a pessoa.",
+                        sectionTitle3: "🇧🇷 Equivalente natural no Brasil",
+                        equivalentText1: "Que bom que te encontrei.",
+                        sectionTitleSynonyms: "✨ Sinônimos e Variações",
+                        synonyms: [{
+                            text: "Que bom que te peguei!"
+                        }, {
+                            text: "Ainda bem que te vi."
+                        }, {
+                            text: "Just the person I wanted to see!"
+                        }],
+                        sectionTitle4: "💬 Diálogo Bilíngue",
+                        englishTitle: "English",
+                        portugueseTitle: "Português",
+                        dialogue: [{
+                            en: "Sarah: \"I'm heading out for lunch now.\"",
+                            pt: "Sarah: \"Estou saindo para almoçar agora.\""
+                        }, {
+                            en: "Tom: \"I am glad to catch you! I have a question about the report.\"",
+                            pt: "Tom: \"Que bom que te encontrei! Tenho uma pergunta sobre o relatório.\""
+                        }, {
+                            en: "Manager: \"Are you leaving for the day?\"",
+                            pt: "Gerente: \"Você está indo embora por hoje?\""
+                        }, {
+                            en: "Employee: \"I am, why?\"",
+                            pt: "Funcionário: \"Sim, por quê?\""
+                        }, {
+                            en: "Manager: \"I am glad to catch you! There's an urgent task that came in.\"",
+                            pt: "Gerente: \"Que bom que te encontrei! Chegou uma tarefa urgente.\""
+                        }],
+                        sectionTitle5: "🎯 Dicas e Associações",
+                        usageTips: [{
+                            text: "A frase transmite um senso de alívio e urgência, como se o encontro fosse crucial."
+                        }, {
+                            text: "É frequentemente seguida por um pedido ou uma informação importante."
+                        }, {
+                            text: "É uma expressão natural e comum em ambientes profissionais e sociais."
+                        }, {
+                            text: "💡 Lembre-se: 'Catch' é um verbo irregular. O passado é 'caught' e o futuro é 'will catch'."
+                        }],
+                        sectionTitle6: "🧩 Exercício de Fixação",
+                        exerciseScene: "Cena: Você está na porta de saída do escritório e vê um colega que estava procurando para fazer uma pergunta.",
+                        exercisePrompt: "Como você o cumprimenta para expressar alívio por tê-lo encontrado antes que ele fosse embora?",
+                        correctAnswer: "I am glad to catch you",
+                        inputPlaceholder: "Type the expression here...",
+                        submitBtn: "Check Answer",
+                        feedbackCorrect: "Perfeito! Você usou a expressão no contexto certo. Continue assim!",
+                        feedbackIncorrect: "Quase lá! Lembre-se que a expressão completa é 'I am glad to catch you'. Tente novamente!"
+                    },
+                    en: {
+                        mainTitle: "Real English for Brazilians",
+                        langToggleBtn: "Mudar para Português",
+                        sectionTitle1: "Immersive Scene",
+                        scriptText: "CARLOS: \"I need to go now, I have a meeting.\" ANA: \"Wait! I am glad to catch you! I need to talk to you about dinner tonight.\"",
+                        situationText: "Used to express relief at having found someone or managed to speak with them before they left or became unavailable.",
+                        ptContextText: "Context: Ana is at the office door, trying to talk to Carlos before he leaves for a meeting.",
+                        phraseHighlight: "I am glad to catch you",
+                        sectionTitle2: "📌 Explanation",
+                        meaningText: "The verb **catch** here means to 'find' or 'get' someone at an opportune moment, usually before they leave. The phrase is used to express gratitude or relief for having had the opportunity to speak with the person.",
+                        sectionTitle3: "🇧🇷 Natural equivalent in Brazil",
+                        equivalentText1: "Que bom que te encontrei.",
+                        sectionTitleSynonyms: "✨ Synonyms and Variations",
+                        synonyms: [{
+                            text: "I'm glad I caught you!"
+                        }, {
+                            text: "I'm so glad I found you."
+                        }, {
+                            text: "Just the person I wanted to see!"
+                        }],
+                        sectionTitle4: "💬 Bilingual Dialogue",
+                        englishTitle: "English",
+                        portugueseTitle: "Portuguese",
+                        dialogue: [{
+                            en: "Sarah: \"I'm heading out for lunch now.\"",
+                            pt: "Sarah: \"Estou saindo para almoçar agora.\""
+                        }, {
+                            en: "Tom: \"I am glad to catch you! I have a question about the report.\"",
+                            pt: "Tom: \"Que bom que te encontrei! Tenho uma pergunta sobre o relatório.\""
+                        }, {
+                            en: "Manager: \"Are you leaving for the day?\"",
+                            pt: "Gerente: \"Você está indo embora por hoje?\""
+                        }, {
+                            en: "Employee: \"I am, why?\"",
+                            pt: "Funcionário: \"Sim, por quê?\""
+                        }, {
+                            en: "Manager: \"I am glad to catch you! There's an urgent task that came in.\"",
+                            pt: "Gerente: \"Que bom que te encontrei! Chegou uma tarefa urgente.\""
+                        }],
+                        sectionTitle5: "🎯 Dicas e Associações",
+                        usageTips: [{
+                            text: "The phrase conveys a sense of relief and urgency, as if the meeting were crucial."
+                        }, {
+                            text: "It is often followed by a request or an important piece of information."
+                        }, {
+                            text: "It is a natural and common expression in professional and social settings."
+                        }, {
+                            text: "💡 Remember: 'Catch' is an irregular verb. The past tense is 'caught' and the future is 'will catch'."
+                        }],
+                        sectionTitle6: "🧩 Fixation Exercise",
+                        exerciseScene: "Scene: You are at the office exit and see a colleague you were looking for to ask a question.",
+                        exercisePrompt: "How do you greet them to express relief at having found them before they left?",
+                        correctAnswer: "I am glad to catch you",
+                        inputPlaceholder: "Digite a expressão aqui...",
+                        submitBtn: "Verificar Resposta",
+                        feedbackCorrect: "Perfect! You used the expression in the right context. Keep it up!",
+                        feedbackIncorrect: "Almost there! Remember the full expression is 'I am glad to catch you'. Try again!"
+                    }
+                },
+                'lesson7': {
+                    pt: {
+                        mainTitle: "Real English for Brazilians",
+                        langToggleBtn: "Switch to English",
+                        sectionTitle1: "Cena Imersiva",
+                        scriptText: "CARLA: \"Preciso ir para casa, mas não tem Uber disponível.\" ROBERTO: \"Não se preocupe, eu te deixo lá.\"",
+                        situationText: "Usada para se oferecer para dar uma carona a alguém, levando a pessoa de um local para outro, geralmente de carro.",
+                        ptContextText: "Contexto: Carla e Roberto saem do trabalho e Carla está com dificuldade de encontrar transporte para ir para casa.",
+                        phraseHighlight: "I will drop you off",
+                        sectionTitle2: "📌 Explicação",
+                        meaningText: "O phrasal verb **drop off** significa levar alguém para um local e deixá-lo lá. A expressão é bastante casual e amigável, e indica que você está se oferecendo para dar uma carona.",
+                        sectionTitle3: "🇧🇷 Equivalente natural no Brasil",
+                        equivalentText1: "Eu te deixo lá.",
+                        sectionTitleSynonyms: "✨ Sinônimos e Variações",
+                        synonyms: [{
+                            text: "I can give you a ride."
+                        }, {
+                            text: "I can take you there."
+                        }, {
+                            text: "Eu te dou uma carona."
+                        }],
+                        sectionTitle4: "💬 Diálogo Bilíngue",
+                        englishTitle: "English",
+                        portugueseTitle: "Português",
+                        dialogue: [{
+                            en: "Friend: \"The subway station is a bit far from here.\"",
+                            pt: "Amigo: \"A estação de metrô é um pouco longe daqui.\""
+                        }, {
+                            en: "You: \"Don't worry, I'll drop you off.\"",
+                            pt: "Você: \"Não se preocupe, eu te deixo lá.\""
+                        }, {
+                            en: "Mom: \"I have to go to the supermarket. Can you take me?\"",
+                            pt: "Mãe: \"Eu tenho que ir ao supermercado. Você pode me levar?\""
+                        }, {
+                            en: "Son: \"Yes, I will drop you off on my way to work.\"",
+                            pt: "Filho: \"Sim, eu te deixo lá no meu caminho para o trabalho.\""
+                        }],
+                        sectionTitle5: "🎯 Dicas e Associações",
+                        usageTips: [{
+                            text: "Essa é uma forma educada e prestativa de oferecer ajuda a alguém."
+                        }, {
+                            text: "Pode ser usada com amigos, familiares e colegas de trabalho, desde que você tenha um bom relacionamento com eles."
+                        }, {
+                            text: "Não é usada para transporte público, apenas para caronas particulares."
+                        }, {
+                            text: "💡 Lembre-se: 'Drop off' é um verbo separado, então você pode dizer 'I'll drop you off' ou 'I'll drop off you' dependendo da frase."
+                        }],
+                        sectionTitle6: "🧩 Exercício de Fixação",
+                        exerciseScene: "Cena: Seu amigo está saindo do cinema e te pergunta se você poderia levá-lo para casa.",
+                        exercisePrompt: "Como você responde a ele para oferecer uma carona?",
+                        correctAnswer: "I will drop you off",
+                        inputPlaceholder: "Type the expression here...",
+                        submitBtn: "Check Answer",
+                        feedbackCorrect: "Perfeito! Você usou a expressão no contexto certo. Continue assim!",
+                        feedbackIncorrect: "Quase lá! Lembre-se que a expressão completa é 'I will drop you off'. Tente novamente!"
+                    },
+                    en: {
+                        mainTitle: "Real English for Brazilians",
+                        langToggleBtn: "Mudar para Português",
+                        sectionTitle1: "Immersive Scene",
+                        scriptText: "CARLA: \"I need to go home, but there's no Uber available.\" ROBERTO: \"Don't worry, I will drop you off.\"",
+                        situationText: "Used to offer to give someone a ride, taking them from one place to another, usually by car.",
+                        ptContextText: "Context: Carla and Roberto are leaving work and Carla is having trouble finding a ride home.",
+                        phraseHighlight: "I will drop you off",
+                        sectionTitle2: "📌 Explanation",
+                        meaningText: "The phrasal verb **drop off** means to take someone to a location and leave them there. The expression is very casual and friendly, and indicates that you are offering to give a ride.",
+                        sectionTitle3: "🇧🇷 Natural equivalent in Brazil",
+                        equivalentText1: "Eu te deixo lá.",
+                        sectionTitleSynonyms: "✨ Synonyms and Variations",
+                        synonyms: [{
+                            text: "I can give you a ride."
+                        }, {
+                            text: "I can take you there."
+                        }, {
+                            text: "Eu te dou uma carona."
+                        }],
+                        sectionTitle4: "💬 Bilingual Dialogue",
+                        englishTitle: "English",
+                        portugueseTitle: "Portuguese",
+                        dialogue: [{
+                            en: "Friend: \"The subway station is a bit far from here.\"",
+                            pt: "Amigo: \"A estação de metrô é um pouco longe daqui.\""
+                        }, {
+                            en: "You: \"Don't worry, I'll drop you off.\"",
+                            pt: "Você: \"Não se preocupe, eu te deixo lá.\""
+                        }, {
+                            en: "Mom: \"I have to go to the supermarket. Can you take me?\"",
+                            pt: "Mãe: \"Eu tenho que ir ao supermercado. Você pode me levar?\""
+                        }, {
+                            en: "Son: \"Yes, I will drop you off on my way to work.\"",
+                            pt: "Filho: \"Sim, eu te deixo lá no meu caminho para o trabalho.\""
+                        }],
+                        sectionTitle5: "🎯 Dicas e Associações",
+                        usageTips: [{
+                            text: "This is a polite and helpful way to offer assistance to someone."
+                        }, {
+                            text: "It can be used with friends, family, and colleagues, as long as you have a good relationship with them."
+                        }, {
+                            text: "It is not used for public transportation, only for private rides."
+                        }, {
+                            text: "💡 Remember: 'Drop off' is a separable verb, so you can say 'I'll drop you off' or 'I'll drop off you' depending on the phrase."
+                        }],
+                        sectionTitle6: "🧩 Fixation Exercise",
+                        exerciseScene: "Scene: Your friend is leaving the movie theater and asks you if you can take him home.",
+                        exercisePrompt: "How do you respond to him to offer a ride?",
+                        correctAnswer: "I will drop you off",
+                        inputPlaceholder: "Digite a expressão aqui...",
+                        submitBtn: "Verificar Resposta",
+                        feedbackCorrect: "Perfect! You used the expression in the right context. Keep it up!",
+                        feedbackIncorrect: "Almost there! Remember the full expression is 'I will drop you off'. Try again!"
+                    }
+                },
+                'lesson8': {
+                    pt: {
+                        mainTitle: "Real English for Brazilians",
+                        langToggleBtn: "Switch to English",
+                        sectionTitle1: "Cena Imersiva",
+                        scriptText: "LUCAS: \"Onde está o João? A reunião começa em cinco minutos.\" MARIANA: \"Ele me ligou. Ele está atrasado para o trabalho.\"",
+                        situationText: "Usada para explicar que alguém está atrasado para um compromisso, geralmente o trabalho, e está a caminho.",
+                        ptContextText: "Contexto: Lucas e Mariana estão esperando um colega, o João, para uma reunião no escritório.",
+                        phraseHighlight: "He is running late for work",
+                        sectionTitle2: "📌 Explicação",
+                        meaningText: "A expressão **running late** é muito mais comum e natural do que simplesmente 'is late'. Ela transmite a ideia de que a pessoa está a caminho e se apressando para chegar, mas que vai se atrasar.",
+                        sectionTitle3: "🇧🇷 Equivalente natural no Brasil",
+                        equivalentText1: "Ele está atrasado para o trabalho.",
+                        sectionTitleSynonyms: "✨ Sinônimos e Variações",
+                        synonyms: [{
+                            text: "He's behind schedule."
+                        }, {
+                            text: "He's not going to be on time."
+                        }, {
+                            text: "He's delayed."
+                        }],
+                        sectionTitle4: "💬 Diálogo Bilíngue",
+                        englishTitle: "English",
+                        portugueseTitle: "Português",
+                        dialogue: [{
+                            en: "Boss: \"Is Tom at his desk yet?\"",
+                            pt: "Chefe: \"O Tom já chegou?\""
+                        }, {
+                            en: "Colleague: \"No, he called me. He is running late for work.\"",
+                            pt: "Colega: \"Não, ele me ligou. Ele está atrasado para o trabalho.\""
+                        }, {
+                            en: "Mom: \"Where is your brother? I told him to be ready by 8.\"",
+                            pt: "Mãe: \"Onde está seu irmão? Eu disse para ele ficar pronto até as 8.\""
+                        }, {
+                            en: "Daughter: \"He is running late for his appointment, but he is on his way.\"",
+                            pt: "Filha: \"Ele está atrasado para a consulta, mas já está a caminho.\""
+                        }],
+                        sectionTitle5: "🎯 Dicas e Associações",
+                        usageTips: [{
+                            text: "Use 'running late' em vez de 'is late' para soar mais natural e fluente, como um nativo."
+                        }, {
+                            text: "Pode ser usada com 'I' (I am running late) ou 'we' (We are running late)."
+                        }, {
+                            text: "Não significa que a pessoa está correndo fisicamente, mas sim que está apressada."
+                        }, {
+                            text: "💡 Lembre-se: Você pode usar essa expressão para qualquer compromisso: 'running late for a meeting', 'running late for school'."
+                        }],
+                        sectionTitle6: "🧩 Exercício de Fixação",
+                        exerciseScene: "Cena: Seu chefe te liga e pergunta por que seu colega de equipe, o Tom, ainda não chegou.",
+                        exercisePrompt: "Como você explica que ele está a caminho, mas vai se atrasar?",
+                        correctAnswer: "He is running late for work",
+                        inputPlaceholder: "Type the expression here...",
+                        submitBtn: "Check Answer",
+                        feedbackCorrect: "Perfeito! Você usou a expressão no contexto certo. Continue assim!",
+                        feedbackIncorrect: "Quase lá! Lembre-se que a expressão completa é 'He is running late for work'. Tente novamente!"
+                    },
+                    en: {
+                        mainTitle: "Real English for Brazilians",
+                        langToggleBtn: "Mudar para Português",
+                        sectionTitle1: "Immersive Scene",
+                        scriptText: "LUCAS: \"Where is John? The meeting starts in five minutes.\" MARIANA: \"He called me. He is running late for work.\"",
+                        situationText: "Used to explain that someone is late for a commitment, usually work, and is on their way.",
+                        ptContextText: "Context: Lucas and Mariana are waiting for a colleague, John, for a meeting at the office.",
+                        phraseHighlight: "He is running late for work",
+                        sectionTitle2: "📌 Explanation",
+                        meaningText: "The expression **running late** is much more common and natural than simply 'is late'. It conveys the idea that the person is on their way and rushing to get there, but will be delayed.",
+                        sectionTitle3: "🇧🇷 Natural equivalent in Brazil",
+                        equivalentText1: "Ele está atrasado para o trabalho.",
+                        sectionTitleSynonyms: "✨ Synonyms and Variations",
+                        synonyms: [{
+                            text: "He's behind schedule."
+                        }, {
+                            text: "He's not going to be on time."
+                        }, {
+                            text: "He's delayed."
+                        }],
+                        sectionTitle4: "💬 Bilingual Dialogue",
+                        englishTitle: "English",
+                        portugueseTitle: "Portuguese",
+                        dialogue: [{
+                            en: "Boss: \"Is Tom at his desk yet?\"",
+                            pt: "Chefe: \"O Tom já chegou?\""
+                        }, {
+                            en: "Colleague: \"No, he called me. He is running late for work.\"",
+                            pt: "Colega: \"Não, ele me ligou. Ele está atrasado para o trabalho.\""
+                        }, {
+                            en: "Mom: \"Where is your brother? I told him to be ready by 8.\"",
+                            pt: "Mãe: \"Onde está seu irmão? Eu disse para ele ficar pronto até as 8.\""
+                        }, {
+                            en: "Daughter: \"He is running late for his appointment, but he is on his way.\"",
+                            pt: "Filha: \"Ele está atrasado para a consulta, mas já está a caminho.\""
+                        }],
+                        sectionTitle5: "🎯 Dicas e Associações",
+                        usageTips: [{
+                            text: "Use 'running late' instead of 'is late' to sound more natural and fluent, like a native speaker."
+                        }, {
+                            text: "It can be used with 'I' (I am running late) or 'we' (We are running late)."
+                        }, {
+                            text: "It doesn't mean the person is physically running, but rather that they are in a hurry."
+                        }, {
+                            text: "💡 Remember: You can use this expression for any commitment: 'running late for a meeting', 'running late for school'."
+                        }],
+                        sectionTitle6: "🧩 Fixation Exercise",
+                        exerciseScene: "Scene: Your boss calls you and asks why your teammate, Tom, hasn't arrived yet.",
+                        exercisePrompt: "How do you explain that he is on his way, but will be late?",
+                        correctAnswer: "He is running late for work",
+                        inputPlaceholder: "Digite a expressão aqui...",
+                        submitBtn: "Verificar Resposta",
+                        feedbackCorrect: "Perfect! You used the expression in the right context. Keep it up!",
+                        feedbackIncorrect: "Almost there! Remember the full expression is 'He is running late for work'. Try again!"
+                    }
+                },
+                'lesson9': {
+                    pt: {
+                        mainTitle: "Real English for Brazilians",
+                        langToggleBtn: "Switch to English",
+                        sectionTitle1: "Cena Imersiva",
+                        scriptText: "MARIA: \"O projeto do nosso concorrente foi lançado com um novo recurso.\" PEDRO: \"Precisamos reagir rapidamente para nos mantermos à frente.\"",
+                        situationText: "Usado para expressar a necessidade de ser proativo, manter uma vantagem e não ficar para trás em relação a concorrentes ou outros em uma área específica.",
+                        ptContextText: "Contexto: Maria e Pedro são colegas de trabalho e estão discutindo uma nova funcionalidade que o concorrente lançou.",
+                        phraseHighlight: "stay ahead",
+                        sectionTitle2: "📌 Explicação",
+                        meaningText: "A expressão **stay ahead** significa manter-se em uma posição de liderança ou vantagem. É usada para enfatizar a importância de ser proativo e inovador para não ser superado por outros.",
+                        sectionTitle3: "🇧🇷 Equivalente natural no Brasil",
+                        equivalentText1: "Manter-se à frente.",
+                        sectionTitleSynonyms: "✨ Sinônimos e Variações",
+                        synonyms: [{
+                            text: "Keep up the pace."
+                        }, {
+                            text: "Maintain the lead."
+                        }, {
+                            text: "Keep in front."
+                        }],
+                        sectionTitle4: "💬 Diálogo Bilíngue",
+                        englishTitle: "English",
+                        portugueseTitle: "Português",
+                        dialogue: [{
+                            en: "Coach: \"We need to practice more if we want to stay ahead of the other team.\"",
+                            pt: "Treinador: \"Precisamos praticar mais se quisermos nos manter à frente do outro time.\""
+                        }, {
+                            en: "Sarah: \"How can we stay ahead in this competitive market?\"",
+                            pt: "Sarah: \"Como podemos nos manter à frente neste mercado competitivo?\""
+                        }, {
+                            en: "Manager: \"By constantly innovating and improving our products.\"",
+                            pt: "Gerente: \"Inovando e melhorando nossos produtos constantemente.\""
+                        }],
+                        sectionTitle5: "🎯 Dicas e Associações",
+                        usageTips: [{
+                            text: "Use para enfatizar a importância de ser proativo e ter um pensamento a longo prazo."
+                        }, {
+                            text: "A expressão é comum em contextos de negócios, esportes e vida acadêmica."
+                        }, {
+                            text: "Pode ser combinada com outras palavras para especificar a área, como 'stay ahead of the curve' (manter-se à frente da curva)."
+                        }, {
+                            text: "💡 Lembre-se: 'Ahead' se pronuncia com o som de 'é' no início, como em 'á-rééd'."
+                        }],
+                        sectionTitle6: "🧩 Exercício de Fixação",
+                        exerciseScene: "Cena: Seu professor te pergunta o que você precisa fazer para tirar uma nota alta nas próximas provas.",
+                        exercisePrompt: "Como você responde para dizer que precisa estudar mais para se manter à frente dos seus colegas?",
+                        correctAnswer: "stay ahead",
+                        inputPlaceholder: "Type the expression here...",
+                        submitBtn: "Check Answer",
+                        feedbackCorrect: "Perfeito! Você usou a expressão no contexto certo. Continue assim!",
+                        feedbackIncorrect: "Quase lá! Lembre-se que a expressão correta é 'stay ahead'. Tente novamente!"
+                    },
+                    en: {
+                        mainTitle: "Real English for Brazilians",
+                        langToggleBtn: "Mudar para Português",
+                        sectionTitle1: "Immersive Scene",
+                        scriptText: "MARIA: \"Our competitor's project was launched with a new feature.\" PEDRO: \"We need to react quickly to stay ahead.\"",
+                        situationText: "Used to express the need to be proactive, maintain an advantage, and not fall behind competitors or others in a specific area.",
+                        ptContextText: "Context: Maria and Pedro are colleagues and are discussing a new feature that their competitor launched.",
+                        phraseHighlight: "stay ahead",
+                        sectionTitle2: "📌 Explanation",
+                        meaningText: "The expression **stay ahead** means to maintain a position of leadership or advantage. It is used to emphasize the importance of being proactive and innovative so as not to be surpassed by others.",
+                        sectionTitle3: "🇧🇷 Natural equivalent in Brazil",
+                        equivalentText1: "Manter-se à frente.",
+                        sectionTitleSynonyms: "✨ Synonyms and Variations",
+                        synonyms: [{
+                            text: "Keep up the pace."
+                        }, {
+                            text: "Maintain the lead."
+                        }, {
+                            text: "Keep in front."
+                        }],
+                        sectionTitle4: "💬 Bilingual Dialogue",
+                        englishTitle: "English",
+                        portugueseTitle: "Portuguese",
+                        dialogue: [{
+                            en: "Coach: \"We need to practice more if we want to stay ahead of the other team.\"",
+                            pt: "Treinador: \"Precisamos praticar mais se quisermos nos manter à frente do outro time.\""
+                        }, {
+                            en: "Sarah: \"How can we stay ahead in this competitive market?\"",
+                            pt: "Sarah: \"Como podemos nos manter à frente neste mercado competitivo?\""
+                        }, {
+                            en: "Manager: \"By constantly innovating and improving our products.\"",
+                            pt: "Gerente: \"Inovando e melhorando nossos produtos constantemente.\""
+                        }],
+                        sectionTitle5: "🎯 Dicas e Associações",
+                        usageTips: [{
+                            text: "Use to emphasize the importance of being proactive and having a long-term mindset."
+                        }, {
+                            text: "The expression is common in business, sports, and academic contexts."
+                        }, {
+                            text: "It can be combined with other words to specify the area, such as 'stay ahead of the curve'."
+                        }, {
+                            text: "💡 Remember: 'Ahead' is pronounced with the 'eh' sound at the beginning, as in 'uh-hed'."
+                        }],
+                        sectionTitle6: "🧩 Fixation Exercise",
+                        exerciseScene: "Scene: Your teacher asks you what you need to do to get a high grade on the next tests.",
+                        exercisePrompt: "How do you respond to say that you need to study more to stay ahead of your classmates?",
+                        correctAnswer: "stay ahead",
+                        inputPlaceholder: "Digite a expressão aqui...",
+                        submitBtn: "Verificar Resposta",
+                        feedbackCorrect: "Perfect! You used the expression in the right context. Keep it up!",
+                        feedbackIncorrect: "Almost there! Remember the correct expression is 'stay ahead'. Try again!"
+                    }
+                },
+                'lesson10': {
+                    pt: {
+                        mainTitle: "Real English for Brazilians",
+                        langToggleBtn: "Switch to English",
+                        sectionTitle1: "Cena Imersiva",
+                        scriptText: "ROBERTO: \"A maratona é muito longa, não sei se consigo terminar.\" JULIA: \"Vamos, você consegue! Você está quase lá!\"",
+                        situationText: "Usado para encorajar alguém que está perto de completar uma tarefa difícil ou um objetivo.",
+                        ptContextText: "Contexto: Roberto está exausto no final de uma maratona, e sua amiga Julia está o encorajando na linha de chegada.",
+                        phraseHighlight: "You're almost there!",
+                        sectionTitle2: "📌 Explicação",
+                        meaningText: "A expressão **you're almost there** é um sinal de encorajamento, indicando que a pessoa superou a parte mais difícil da jornada e está muito perto do sucesso. É uma forma muito comum e positiva de motivar alguém.",
+                        sectionTitle3: "🇧🇷 Equivalente natural no Brasil",
+                        equivalentText1: "Você está quase lá!",
+                        sectionTitleSynonyms: "✨ Sinônimos e Variações",
+                        synonyms: [{
+                            text: "Você está quase chegando!"
+                        }, {
+                            text: "Você está muito perto!"
+                        }, {
+                            text: "A linha de chegada está à vista!"
+                        }],
+                        sectionTitle4: "💬 Diálogo Bilíngue",
+                        englishTitle: "English",
+                        portugueseTitle: "Português",
+                        dialogue: [{
+                            en: "Student: \"I have to finish my final paper, but I'm so tired.\"",
+                            pt: "Estudante: \"Eu tenho que terminar meu trabalho final, mas estou tão cansado.\""
+                        }, {
+                            en: "Friend: \"Just a few more pages. You're almost there!\"",
+                            pt: "Amigo: \"Só mais algumas páginas. Você está quase lá!\""
+                        }, {
+                            en: "Father: \"How much longer until we get home?\"",
+                            pt: "Pai: \"Quanto tempo falta para chegarmos em casa?\""
+                        }, {
+                            en: "Daughter: \"I can see our street! We're almost there!\"",
+                            pt: "Filha: \"Eu consigo ver a nossa rua! Estamos quase lá!\""
+                        }],
+                        sectionTitle5: "🎯 Dicas e Associações",
+                        usageTips: [{
+                            text: "Perfeita para motivar alguém em uma tarefa difícil, como um exame, projeto ou até mesmo um exercício físico."
+                        }, {
+                            text: "É uma expressão positiva e encorajadora, usada em contextos informais e de apoio."
+                        }, {
+                            text: "Pode ser usada com \"we\" (we're almost there) ou \"I\" (I'm almost there)."
+                        }, {
+                            text: "💡 Lembre-se: \"Almost\" é uma palavra que se pronuncia \"ólmost\" (quase), com \"t\" no final. A pronúncia de \"there\" é \"dér\" (lá)."
+                        }],
+                        sectionTitle6: "🧩 Exercício de Fixação",
+                        exerciseScene: "Cena: Você está terminando um grande projeto no trabalho, mas está exausto e não vê a hora de terminar.",
+                        exercisePrompt: "Como você se encoraja para terminar a última etapa do trabalho?",
+                        correctAnswer: "You're almost there!",
+                        inputPlaceholder: "Type the expression here...",
+                        submitBtn: "Check Answer",
+                        feedbackCorrect: "Perfeito! Você usou a expressão no contexto certo. Continue assim!",
+                        feedbackIncorrect: "Quase lá! Lembre-se que a expressão completa é 'You're almost there!'. Tente novamente!"
+                    },
+                    en: {
+                        mainTitle: "Real English for Brazilians",
+                        langToggleBtn: "Mudar para Português",
+                        sectionTitle1: "Immersive Scene",
+                        scriptText: "ROBERTO: \"This marathon is too long, I don't know if I can finish.\" JULIA: \"Come on, you can do it! You're almost there!\"",
+                        situationText: "Used to encourage someone who is close to completing a difficult task or a goal.",
+                        ptContextText: "Context: Roberto is exhausted at the end of a marathon, and his friend Julia is encouraging him at the finish line.",
+                        phraseHighlight: "You're almost there!",
+                        sectionTitle2: "📌 Explanation",
+                        meaningText: "The expression **you're almost there** is a sign of encouragement, indicating that the person has overcome the most difficult part of the journey and is very close to success. It is a very common and positive way to motivate someone.",
+                        sectionTitle3: "🇧🇷 Natural equivalent in Brazil",
+                        equivalentText1: "Você está quase lá!",
+                        sectionTitleSynonyms: "✨ Synonyms and Variations",
+                        synonyms: [{
+                            text: "You're almost at the finish line!"
+                        }, {
+                            text: "You are so close!"
+                        }, {
+                            text: "The finish line is in sight!"
+                        }],
+                        sectionTitle4: "💬 Bilingual Dialogue",
+                        englishTitle: "English",
+                        portugueseTitle: "Portuguese",
+                        dialogue: [{
+                            en: "Student: \"I have to finish my final paper, but I'm so tired.\"",
+                            pt: "Estudante: \"Eu tenho que terminar meu trabalho final, mas estou tão cansado.\""
+                        }, {
+                            en: "Friend: \"Just a few more pages. You're almost there!\"",
+                            pt: "Amigo: \"Só mais algumas páginas. Você está quase lá!\""
+                        }, {
+                            en: "Father: \"How much longer until we get home?\"",
+                            pt: "Pai: \"Quanto tempo falta para chegarmos em casa?\""
+                        }, {
+                            en: "Daughter: \"I can see our street! We're almost there!\"",
+                            pt: "Filha: \"Eu consigo ver a nossa rua! Estamos quase lá!\""
+                        }],
+                        sectionTitle5: "🎯 Dicas e Associações",
+                        usageTips: [{
+                            text: "Perfect for motivating someone on a difficult task, such as an exam, project, or even a physical exercise."
+                        }, {
+                            text: "It is a positive and encouraging expression, used in informal and supportive contexts."
+                        }, {
+                            text: "It can be used with \"we\" (we're almost there) or \"I\" (I'm almost there)."
+                        }, {
+                            text: "💡 Remember: \"Almost\" is a word pronounced as \"ólmost\" (almost), with a \"t\" at the end. The pronunciation of \"there\" is \"dér\" (there)."
+                        }],
+                        sectionTitle6: "🧩 Fixation Exercise",
+                        exerciseScene: "Scene: You are finishing a big project at work, but you are exhausted and can't wait to finish.",
+                        exercisePrompt: "How do you encourage yourself to finish the last step of the work?",
+                        correctAnswer: "You're almost there!",
+                        inputPlaceholder: "Digite a expressão aqui...",
+                        submitBtn: "Verificar Resposta",
+                        feedbackCorrect: "Perfect! You used the expression in the right context. Keep it up!",
+                        feedbackIncorrect: "Almost there! Remember the full expression is 'You're almost there!'. Try again!"
+                    }
+                },
+                'lesson11': { pt: {}, en: {} }
+            };
+            
+            let currentLesson = 'lesson1';
+            let isEnglish = false;
+            const langToggleBtn = document.getElementById('langToggleBtn');
+            const submitBtn = document.getElementById('submitBtn');
+            const inputField = document.getElementById('exerciseInput');
+            const feedbackDiv = document.getElementById('feedback');
+            const lesson1Btn = document.getElementById('lesson1Btn');
+            const lesson2Btn = document.getElementById('lesson2Btn');
+            const lesson3Btn = document.getElementById('lesson3Btn');
+            const lesson4Btn = document.getElementById('lesson4Btn');
+            const lesson5Btn = document.getElementById('lesson5Btn');
+            const lesson6Btn = document.getElementById('lesson6Btn');
+            const lesson7Btn = document.getElementById('lesson7Btn');
+            const lesson8Btn = document.getElementById('lesson8Btn');
+            const lesson9Btn = document = document.getElementById('lesson9Btn');
+            const lesson10Btn = document = document.getElementById('lesson10Btn');
+            const lesson11Btn = document = document.getElementById('lesson11Btn');
+
+            const updateContent = (lessonKey, lang) => {
+                const currentLessonContent = lessons[lessonKey];
+                const currentLangContent = currentLessonContent[lang];
+
+                document.getElementById('mainTitle').textContent = currentLangContent.mainTitle;
+                langToggleBtn.textContent = currentLangContent.langToggleBtn;
+                document.getElementById('sectionTitle1').textContent = currentLangContent.sectionTitle1 || '';
+                document.getElementById('scriptText').textContent = currentLangContent.scriptText || '';
+                document.getElementById('situationText').textContent = currentLangContent.situationText || '';
+                document.getElementById('ptContextText').textContent = currentLangContent.ptContextText || '';
+                document.getElementById('phraseHighlight').textContent = currentLangContent.phraseHighlight || '';
+                document.getElementById('sectionTitle2').textContent = currentLangContent.sectionTitle2 || '';
+                document.getElementById('meaningText').textContent = currentLangContent.meaningText || '';
+                document.getElementById('sectionTitle3').textContent = currentLangContent.sectionTitle3 || '';
+                document.getElementById('equivalentText1').textContent = currentLangContent.equivalentText1 || '';
+                document.getElementById('sectionTitleSynonyms').textContent = currentLangContent.sectionTitleSynonyms || '';
+
+                // Update synonyms content
+                const synonymsList = document.getElementById('synonymsList');
+                synonymsList.innerHTML = '';
+                if (currentLangContent.synonyms && Array.isArray(currentLangContent.synonyms)) {
+                    currentLangContent.synonyms.forEach(synonym => {
+                        const li = document.createElement('li');
+                        li.textContent = synonym.text;
+                        synonymsList.appendChild(li);
+                    });
+                }
+
+                document.getElementById('sectionTitle4').textContent = currentLangContent.sectionTitle4 || '';
+                
+                // Update dialogue content
+                const englishDialogueDiv = document.getElementById('englishDialogue');
+                const portugueseDialogueDiv = document.getElementById('portugueseDialogue');
+                englishDialogueDiv.innerHTML = '';
+                portugueseDialogueDiv.innerHTML = '';
+
+                if (currentLangContent.dialogue && Array.isArray(currentLangContent.dialogue)) {
+                    currentLangContent.dialogue.forEach(line => {
+                        const enP = document.createElement('p');
+                        enP.classList.add('text-lg', 'mb-2');
+                        const [enSpeaker, enText] = (line.en || ':').split(':');
+                        enP.innerHTML = `<span class="font-bold text-indigo-400">${enSpeaker}:</span>${enText}`;
+                        englishDialogueDiv.appendChild(enP);
+
+                        const ptP = document.createElement('p');
+                        ptP.classList.add('text-lg', 'mb-2');
+                        const [ptSpeaker, ptText] = (line.pt || ':').split(':');
+                        ptP.innerHTML = `<span class="font-bold text-indigo-400">${ptSpeaker}:</span>${ptText}`;
+                        portugueseDialogueDiv.appendChild(ptP);
+                    });
+                }
+
+
+                document.getElementById('sectionTitle5').textContent = currentLangContent.sectionTitle5 || '';
+                const tipsList = document.getElementById('usageTips');
+                tipsList.innerHTML = '';
+                if (currentLangContent.usageTips && Array.isArray(currentLangContent.usageTips)) {
+                    currentLangContent.usageTips.forEach((tip, index) => {
+                        const li = document.createElement('li');
+                        li.innerHTML = tip.text;
+                        if (index === currentLangContent.usageTips.length - 1) {
+                            li.classList.add('text-yellow-400', 'font-semibold', 'mt-4');
+                        }
+                        tipsList.appendChild(li);
+                    });
+                }
+                
+                document.getElementById('exerciseTitle').textContent = currentLangContent.sectionTitle6 || '';
+                document.getElementById('exerciseScene').textContent = currentLangContent.exerciseScene || '';
+                document.getElementById('exercisePrompt').innerHTML = currentLangContent.exercisePrompt || '';
+                inputField.placeholder = currentLangContent.inputPlaceholder || 'Type the expression here...';
+                submitBtn.textContent = currentLangContent.submitBtn || 'Check Answer';
+                feedbackDiv.style.display = 'none';
+                inputField.value = '';
+            };
+
+            const switchLesson = (newLessonKey) => {
+                currentLesson = newLessonKey;
+                updateContent(currentLesson, isEnglish ? 'en' : 'pt');
+            };
+
+            lesson1Btn.addEventListener('click', () => switchLesson('lesson1'));
+            lesson2Btn.addEventListener('click', () => switchLesson('lesson2'));
+            lesson3Btn.addEventListener('click', () => switchLesson('lesson3'));
+            lesson4Btn.addEventListener('click', () => switchLesson('lesson4'));
+            lesson5Btn.addEventListener('click', () => switchLesson('lesson5'));
+            lesson6Btn.addEventListener('click', () => switchLesson('lesson6'));
+            lesson7Btn.addEventListener('click', () => switchLesson('lesson7'));
+            lesson8Btn.addEventListener('click', () => switchLesson('lesson8'));
+            lesson9Btn.addEventListener('click', () => switchLesson('lesson9'));
+            lesson10Btn.addEventListener('click', () => switchLesson('lesson10'));
+
+            langToggleBtn.addEventListener('click', () => {
+                isEnglish = !isEnglish;
+                updateContent(currentLesson, isEnglish ? 'en' : 'pt');
+            });
+
+            submitBtn.addEventListener('click', () => {
+                const answer = inputField.value.trim().toLowerCase();
+                const correctAnswer = lessons[currentLesson][isEnglish ? 'en' : 'pt'].correctAnswer.toLowerCase();
+
+                if (answer === correctAnswer) {
+                    feedbackDiv.style.display = 'block';
+                    feedbackDiv.textContent = isEnglish ? lessons[currentLesson].en.feedbackCorrect : lessons[currentLesson].pt.feedbackCorrect;
+                    feedbackDiv.classList.remove('text-red-500');
+                    feedbackDiv.classList.add('text-green-600');
+                } else {
+                    feedbackDiv.style.display = 'block';
+                    feedbackDiv.textContent = isEnglish ? lessons[currentLesson].en.feedbackIncorrect : lessons[currentLesson].pt.feedbackIncorrect;
+                    feedbackDiv.classList.remove('text-green-600');
+                    feedbackDiv.classList.add('text-red-500');
+                }
+            });
+
+            inputField.addEventListener('keypress', (e) => {
+                if (e.key === 'Enter') {
+                    submitBtn.click();
+                }
+            });
+
+            // Initial load
+            updateContent(currentLesson, 'pt');
+        });
+    </script>
+</body>
+</html>
